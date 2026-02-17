@@ -1,12 +1,14 @@
-import { BrowserRouter as Router } from 'react-router-dom'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import LandingPage from './pages/LandingPage'
+import DashboardPage from './pages/DashboardPage'
 
 function App() {
   return (
     <Router>
-      <div className="App">
-        <LandingPage />
-      </div>
+      <Routes>
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/dashboard" element={<DashboardPage />} />
+      </Routes>
     </Router>
   )
 }
