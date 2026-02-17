@@ -18,6 +18,7 @@ const Header = () => {
     { name: 'Beneficios', href: '#beneficios' },
     { name: 'Indicadores', href: '#indicadores' },
     { name: 'Contacto', href: '#contacto' },
+    { name: 'Buscador', href: '/search' },
   ]
 
   return (
